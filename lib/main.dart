@@ -193,7 +193,7 @@ class DashboardPage extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20), border: Border.all(color: const Color(0xFFE7EEE7))),
         child: Row(children: [
-          Container(width: 48, height: 48, decoration: BoxDecoration(color: pumpOn ? pale : const Color(0xFFFFF2E8), borderRadius: BorderRadius.circular(15)), child: Icon(Icons.water_pump_rounded, color: pumpOn ? forest : Colors.deepOrange)),
+          Container(width: 48, height: 48, decoration: BoxDecoration(color: pumpOn ? pale : const Color(0xFFFFF2E8), borderRadius: BorderRadius.circular(15)), child: Icon(Icons.water_drop_rounded, color: pumpOn ? forest : Colors.deepOrange)),
           const SizedBox(width: 12),
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             const Text('مضخة المياه', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15)),
@@ -240,7 +240,7 @@ class IrrigationPage extends StatelessWidget {
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(22), border: Border.all(color: const Color(0xFFE7EEE7))),
       child: Column(children: [
-        Container(width: 76, height: 76, decoration: BoxDecoration(color: pale, borderRadius: BorderRadius.circular(24)), child: const Icon(Icons.water_pump_rounded, color: forest, size: 40)),
+        Container(width: 76, height: 76, decoration: BoxDecoration(color: pale, borderRadius: BorderRadius.circular(24)), child: const Icon(Icons.water_drop_rounded, color: forest, size: 40)),
         const SizedBox(height: 12),
         const Text('مضخة الري الرئيسية', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
         Text(pumpOn ? 'حالة المضخة: تعمل تجريبياً' : 'حالة المضخة: متوقفة', style: const TextStyle(color: Colors.black54)),
